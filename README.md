@@ -25,6 +25,14 @@
     - 软考中级网络工程师（已完成）
     - 华为认证HCIP数通H12-821（已完成）
     - 华为认证HCIP数通H12-831（已完成）
+- 求职类：
+    - python和python基础库
+        - Fastapi 开发框架
+        - 计算、数据分析类：NumPy、SciPy、SymPy、Pandas
+        - 图像、视觉：matplotlib、pillow
+    - Agent八股文
+    - 系统的网络工程师
+    - Linux运维
 
 笔记的主要来源：
 - 个人学习笔记
